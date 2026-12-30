@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "platform": "windows-x64",
+  "repositoryId": 1517453111,
+  "latestRelease": "https://api.github.com/repos/buzzzed6oh3cypher-star/Gull-Pier-Releases/releases/latest",
+  "gameAsset": "GullPier.exe",
+  "installerAsset": "GullPier-Setup.exe",
+  "digestAlgorithm": "sha256"
+}
